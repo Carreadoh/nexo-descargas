@@ -1,0 +1,10 @@
+{
+  "version": "2026.12.26.1930",
+  "file": "versiones/2026.12.26.1930/Nexo.exe",
+  "size": 35526144,
+  "sha256": "f57a43a7fddf7bf7e7f1ab96448cd9ce1eace5313cf2233717e99634cbc2d593",
+  "news": [
+    "Al elegir, tu recuadro mide lo mismo que el del aliado que elige contigo",
+    "Al bloquear, tu recuadro muestra al campeón que marcaste, tachado"
+  ]
+}
